@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+
+    <!-- 文字コード -->
+    <meta charset="UTF-8">
+
+    <!-- ブラウザで表示されるタイトル -->
+    <title>TSUTSUMU</title>
+
+    <!-- スタイルシート -->
+    <link href="css/reset.min.css" rel="stylesheet" type="text/css">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+
+    <!-- 表示領域をデバイス依存にする、viewportを設定する -->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0,viewport-fit=cover">
+
+  </head>
+
+
+  <body>
+  
+    <header class="header" id="header">
+      <div class="header-left">
+        <a class="header-logo" href="#">
+          <img src="images/TSUTSUMU_logo.svg" alt="TSUTSUMU">
+        </a>
+        <span class="header-logo-sub">採用サイト</span>
+      </div>
+
+      <div class="header-right">
+        <nav class="header-nav">
+          <ul class="header-nav-list">
+            <li><a href="#about">私たちについて</a></li>
+            <li><a href="#business">事業内容</a></li>
+            <li><a href="#member">メンバー紹介</a></li>
+            <li><a href="#work">働く環境</a></li>
+            <li><a href="#recruit">募集要項</a></li>
+            <li><a href="#flow">選考フロー</a></li>
+            <li><a href="#faq">よくある質問</a></li>
+          </ul>
+        </nav>
+        <div class="btn-header">
+          <a href="#entry">エントリー</a>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        class="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="sp-drawer"
+      >
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+
+      <div class="drawer-backdrop" hidden></div>
+      <nav id="sp-drawer" class="sp-drawer" aria-label="スマホメニュー" hidden>
+        <ul class="sp-drawer__list">
+          <li><a href="#about">私たちについて</a></li>
+          <li><a href="#business">事業内容</a></li>
+          <li><a href="#member">メンバー紹介</a></li>
+          <li><a href="#work">働く環境</a></li>
+          <li><a href="#recruit">募集要項</a></li>
+          <li><a href="#flow">選考フロー</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+          <li><a href="#entry">エントリー</a></li>
+        </ul>
+      </nav>
+    </header>
+
+
+    <section class="mv" id="mv">
+      <div class="mv-inner">
+        <div class="mv-images">
+          <img src="images/office.PNG" alt="オフィス" class="mv-img mv-img--1 "
+          >
+          <img src="images/FV会議.PNG" alt="会議風景" class="mv-img mv-img--2 "
+          >
+          <img src="images/エンジニア.png" alt="エンジニア" class="mv-img mv-img--3 "
+          >
+          <img src="images/FVおもちゃ.PNG" alt="おもちゃと服" class="mv-img mv-img--4 "
+          >
+        </div>
+        <h1 class="mv-text">世界を、<span class="sp-br"></span>やさしさでつつむ</h1>
+      </div>
+    </section>
+
+
+<!-- 私たちについて セクション-->
+    <section class="about" id="about">
+      <div class="about-inner">
+        
+        <div class="about-images">
+          <img src="images/花about-image.png" alt="商品開発風景">
+        </div> 
+
+        <div class="about-content">
+          <h2 class="section-title">私たちについて</h2>
+          <p class="section-subtitle">ABOUT US</p>
+
+            <p class="section-text">
+              TSUTSUMUでは、あかちゃんがやさしさにつつまれて安心できるような暮らしのための商品開発に取り組んできました。
+            </p>
+
+            <p class="section-text">
+              また、これからはあかちゃんだけでなくママやパパ、おじいちゃんおばあちゃんまで
+              家族みんながやさしく幸せに暮らせるような世界を創り出していくことがわたしたちの使命だと考えています。
+            </p>
+
+            <p class="section-text">
+              もっともっとやさしさでつつまれる世界を目指して。
+            </p>
+        </div>
+        <a href="#" class="about-button">私たちの想いを知る</a>
+      </div>
+    </section>
+
+<!-- 事業について セクション-->
+    <section class="business" id="business">
+      <div class="business-inner">
+        
+        <div class="business-intro">
+          <h2 class="section-title">事業内容</h2>
+          <p class="section-subtitle">BUSINESS US</p>
+
+          <p class="section-text">
+          TSUTSUMUではあかちゃんだけでなく、家族みんなが幸せになることを目指した
+        事業を展開しています。
+          </p>
+        </div> 
+
+        <!-- /*ーー1つめ：ベビー用品開発事業ーー*/  -->
+        <div class="business-item">
+        <!-- /*ーー左側画像ーー*/  -->
+          <div class="business-images">
+            <img src="images/事業.PNG" alt="商品開発風景">
+          </div>
+
+        <!-- /*ーー右側テキストーー*/  -->
+          <div class="business-content">
+            <h3 class="business-title">ベビー用品開発事業</h3>
+              <p class="section-text">
+              普段使用する衣類や消耗品を始め、知育玩具など、
+              あかちゃんの安心安全な成長をサポート
+              する商品の開発に取り組んでいます。
+              </p>
+          </div>
+        </div>
+
+        <!-- /*ーー２つめ：フォトブック事業ーー*/  -->
+        <div class="business-item business-item--reverse">
+      
+        <!-- /*ーー左側テキストーー*/  -->
+          <div class="business-content">
+            <h3 class="business-title">フォトブック事業</h3>
+              <p class="section-text">
+              大切な家族の記録をアプリとの連携で簡単に整理、共有できるフォトブックのサービス開発に取り組んでいます。
+              </p>
+          </div>
+
+        <!-- /*ーー右側画像ーー*/  -->
+          <div class="business-images">
+            <img src="images/思い出フォトブック.png" alt="フォトブック風景">
+          </div>
+        </div>
+
+        <!-- /*ーー３つめ：コミュニティ事業ーー*/  -->
+        <div class="business-item business-item--community">
+        <!-- /*ーー左側画像ーー*/  -->
+          <div class="business-images business-images--community">
+            <img src="images/ママ会.PNG" alt="ママたちの談笑画像">
+          </div>
+
+        <!-- /*ーー右側テキストーー*/  -->
+          <div class="business-content">
+            <h3 class="business-title">コミュニティ事業</h3>
+            <p class="section-text">
+              ママ同士の繋がりをつくり、育児の悩みや疑問を解消することのできるコミュニティーサービスの開発に取り組んでいます。
+            </p>
+          </div>
+        </div>
+
+        <div class="business-button-wrap">
+          <a href="#" class="business-button">事業内容を知る</a>
+        </div>  
+      </div>
+    </section>
+      
+
+<!-- メンバー紹介 セクション-->
+    <section class="member" id="member">
+      <div class="member-inner">
+
+        <div class="member-intro">
+          <h2 class="section-title">メンバー紹介</h2>
+          <p class="section-subtitle">PEOPLE</p>
+          <p class="section-text">
+            TSUTSUMUではそれぞれの得意に合わせて活躍できる場が様々あります。<br>
+            各領域でそれぞれの個性を活かし活躍するメンバーの紹介です。
+          </p>
+        </div>
+        <!-- -- メンバー紹介 1人目-- -->
+        <div class="member-grid">
+          <article class="member-card">
+            <div class="member-list">
+              <div class="member-card-image">
+                <img src="images/由紀子さん.PNG" alt="大井由紀子さん">
+                <p class="card-text">
+                  フレックス制度のおかげで、家族<br>
+                  との時間も大切にできています！
+                </p>
+              </div>
+            </div>
+          
+            <div class="member-text">
+              <p class="member-role">
+                コミュニティ事業部  事業責任者
+              </p>
+              <p class="member-name">
+                大井由紀子
+              </p>
+            </div>
+          </article>
+
+        <!-- -- メンバー紹介 ２人目-- -->
+          <article class="member-card">
+            <div class="member-list">
+            <div class="member-card-image">
+              <img src="images/麻衣さん.PNG" alt="遠藤麻衣さん">
+              <p class="card-text">
+                社内託児所があるので、安心して<br>
+                仕事に集中できます。
+              </p>
+            </div>
+          </div>
+          
+          <div class="member-text">
+            <p class="member-role">
+              広報/PR ブランディングマネージャー
+            </p>
+            <p class="member-name">
+              遠藤 麻衣 
+            </p>
+          </div>
+        </article>
+
+        <!-- -- メンバー紹介 ３人目-- -->
+        <article class="member-card">
+          <div class="member-list">
+            <div class="member-card-image">
+              <img src="images/静佳さん.PNG" alt="中野静佳さん">
+              <p class="card-text">
+                産休から復帰後も、安心して<br>
+                働き続けられています！
+              </p>
+            </div>
+          </div>
+          
+          <div class="member-text">
+            <p class="member-role">
+              フォトブック事業部 カスタマーサポート
+            </p>
+            <p class="member-name">
+              中野 静佳 
+            </p>
+          </div>
+        </article>
+
+        <!-- -- メンバー紹介 4人目- -->
+        <article class="member-card">
+          <div class="member-list">
+            <div class="member-card-image">
+              <img src="images/なつきさん.PNG" alt="堀田なつきさん">
+              <p class="card-text">
+                産休から復帰後も、安心して<br>
+                働き続けられています！
+              </p>
+            </div>
+          </div>
+          
+          <div class="member-text">
+            <p class="member-role">
+              フォトブック事業部 デザイナー
+            </p>
+            <p class="member-name">
+              堀田 なつき
+            </p>
+          </div>
+        </article>
+        </div>
+
+          <div class="member-button-wrap">
+            <a href="#" class="member-button">メンバーを知る</a>
+          </div>  
+        </div>
+      </section>
+  
+
+<!-- 働く環境 セクション-->
+    <!-- 働く環境 セクション-->
+    <section class="work work-env" id="work">
+      <div class="work-env__inner work-inner">
+        <div class="work-intro">
+          <h2 class="section-title">働く環境</h2>
+          <p class="section-subtitle">WORK ENVIRONMENT</p>
+          <p class="section-text">
+            TSUTSUMUでは、多種多様な働きかたに合わせて個人がバリューを発揮できるような<br>
+            働き方のサポートを多数用意しております。
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <!-- カード 1枚目-->
+          <article class="work-card">
+            <div class="work-list">
+              <p class="work-label">社内託児所</p>
+              <div class="work-card-image">
+                <img src="images/WK_baby_icon.svg" alt="社内託児所アイコン">
+              </div>
+            </div>
+          </article>
+
+          <!-- カード 2枚目-->
+          <article class="work-card">
+            <div class="work-list">
+              <p class="work-label">フルリモート</p>
+              <div class="work-card-image">
+                <img src="images/WK_deskwork_icon.svg" alt="リモートアイコン">
+              </div>
+            </div>
+          </article>
+
+          <!-- カード 3枚目-->
+          <article class="work-card">
+            <div class="work-list">
+              <p class="work-label">フレックスタイム制</p>
+              <div class="work-card-image">
+                <img src="images/WK_timer_icon.png" alt="時計アイコン">
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="work-button-wrap">
+          <a href="#" class="work-button">働く環境を知る</a>
+        </div>
+      </div>
+    </section>
+        
+<!-- 募集要項 セクション-->
+    <section class="recruit" id="recruit">
+      <div class="recruit-inner">
+
+        <div class="recruit-intro">
+          <h2 class="section-title">募集要項</h2>
+          <p class="section-subtitle">RECRUITMENT</p>
+          <p class="section-text">
+            TSUTSUMUでは、様々な職種の人材を積極的に募集しております。<br>
+            TSUTSUMUが目指す世界に共感し、その実現を本気で一緒に目指せる方、<br>
+            自身のバリューを思う存分に発揮されたい方のご応募をお待ちしております。
+          </p>
+        </div>
+
+        <div class="recruit-grid">
+          <div class="recruit-image">
+            <img src="images/募集要項.PNG" alt="社員が集合している画像">
+          </div>
+        
+            <div class="recruit-list">
+              <div class="recruit-item">
+                <span class="recruit-label">エンジニア</span>
+                <a href="#" class="recruit-arrow" aria-label="エンジニアの募集要項を見る">→</a>
+              </div>
+
+              <div class="recruit-item">
+                <span class="recruit-label">ディレクター</span>
+                <a href="#" class="recruit-arrow" aria-label="ディレクターの募集要項を見る">→</a>
+              </div>
+
+              <div class="recruit-item">
+                <span class="recruit-label">カスタマーサポート</span>
+                <a href="#" class="recruit-arrow" aria-label="カスタマーサポートの募集要項を見る">→</a>
+              </div>
+
+              <div class="recruit-item">
+                <span class="recruit-label">UI/UXデザイナー</span>
+                <a href="#" class="recruit-arrow" aria-label="UI/UXデザイナーの募集要項を見る">→</a>
+              </div>
+
+              <div class="recruit-item">
+                <span class="recruit-label">マーケター</span>
+                <a href="#" class="recruit-arrow" aria-label="マーケターの募集要項を見る">→</a>
+              </div>
+            </div> 
+        </div> 
+      </div>
+    </section>
+
+
+    <!-- 選考フロー セクション-->
+    <section class="flow" id="flow">
+      <div class="flow-inner">
+
+        <div class="flow-intro">
+          <h2 class="section-title">選考フロー</h2>
+          <p class="section-subtitle">FLOW</p>
+          <p class="section-text">
+            TSUTSUMUの仲間になるまでの道のりをご紹介します。<br>
+            選考の流れを知り、私たちと一緒に働く未来を想像しながら一歩踏み出していただけたら嬉しいです。
+          </p>
+        </div>
+
+        <ol class="flow-grid">
+          <li class="flow-card">
+            <div class="flow-circle">
+              <img src="images/FLOW_entry.svg" alt="エントリー">
+            </div>
+            <p class="flow-step-subtitle">STEP 01</p>
+            <p class="section-text">エントリー</p>
+          </li> 
+
+          <li class="flow-card">
+            <div class="flow-circle">
+              <img src="images/FLOW_document.svg" alt="書類選考">
+            </div>
+            <p class="flow-step-subtitle">STEP 02</p>
+            <p class="section-text">書類選考</p>
+          </li> 
+
+          <li class="flow-card">
+            <div class="flow-circle">
+              <img src="images/FLOW_interview.svg" alt="面接">
+            </div>
+            <p class="flow-step-subtitle">STEP 03</p>
+            <p class="section-text">面接</p>
+          </li> 
+
+          <li class="flow-card">
+            <div class="flow-circle">
+              <img src="images/FLOW_joboffer.svg" alt="内定">
+            </div>
+            <p class="flow-step-subtitle">STEP 04</p>
+            <p class="section-text">内定</p>
+          </li> 
+        </ol>             
+
+        <div class="flow-button-wrap">
+          <a href="#" class="flow-button">募集要項を見る</a>
+        </div> 
+
+      </div> 
+    </section>
+
+<!-- よくある質問 セクション-->
+    <section class="faq" id="faq">
+      <div class="faq-inner">
+
+        <div class="faq-intro">
+          <h2 class="section-title">よくある質問</h2>
+          <p class="section-subtitle">FAQ</p>
+          <p class="section-text">
+            TSUTSUMUについて、よくいただく質問をまとめました。<br>
+            気になることを解消して、私たちのことをもっと知っていただけたら嬉しいです。
+          </p>
+        </div>       
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-head" aria-expanded="false">
+              <span class="faq-q">Q</span>
+              <span class="faq-question">未経験の方でも応募できますか？</span>
+              <span class="faq-arrow" aria-hidden="true"></span>
+            </button>
+
+            <div class="faq-body">
+              <p class="faq-answer-text">
+                はい、可能です。<br>
+                これまでの経験やスキルも大切にしていますが、私たちが何より大切にしているのはTSUTSUMUの想いに共感していただける事です。<br>
+                経験の有無に関わらず、同じ想いを持って一緒に歩んでいける方を歓迎しています。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-head" aria-expanded="false">
+              <span class="faq-q">Q</span>
+              <span class="faq-question">どのような人が活躍していますか？</span>
+              <span class="faq-arrow" aria-hidden="true"></span>
+            </button>
+
+            <div class="faq-body">
+              <p class="faq-answer-text">
+                相手を思いやる気持ちを大切にし、周囲と協力しながら前向きに取り組めるメンバーが活躍しています。<br>
+                それぞれが、個性や得意なことを活かしながら自分らしく働いています。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-head" aria-expanded="false">
+              <span class="faq-q">Q</span>
+              <span class="faq-question">入社後はどのような仕事に携わりますか？</span>
+              <span class="faq-arrow" aria-hidden="true"></span>
+            </button>
+
+            <div class="faq-body">
+              <p class="faq-answer-text">
+                配属先や担当する業務によって異なりますが、それぞれの事業を通してあかちゃんとその家族の暮らしを支える仕事に携わっていただきます。<br>
+                詳しい業務内容は、募集要項をご覧ください。
+              </p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター セクション-->
+    <footer class="footer" id="footer">
+      <div class="footer-inner">
+
+        <div class="footer-intro">
+          <h2 class="section-title">やさしさでつつむ未来を、<br class="sp-br">一緒に。</h2>
+
+          <div class="footer-buttons">
+              <a href="#recruit" class="footer-btn is-white">募集要項を見る</a>
+              <a href="#header" class="footer-btn is-accent">エントリー</a>
+          </div>
+
+          <ul class="footer-list">
+            <li><a href="#">会社情報</a></li>             
+            <li><a href="#">プライバシーポリシー</a></li>
+            <li><a href="#">特定商取引法に基づく表示</a></li>
+          </ul>
+
+          <p class="footer-copy">
+            <small>&copy; 2025 TSUTSUMU inc.</small>
+          </p>
+          
+        </div>   
+      </div>  
+    </footer>
+
+
+
+
+    <!-- jQueryの読み込み -->
+    <!-- ドロワー＆FAQ用スクリプト -->
+    <script>
+      (() => {
+        const initDrawer = () => {
+          const hamburger = document.querySelector('.hamburger');
+          const drawer = document.querySelector('.sp-drawer');
+          const backdrop = document.querySelector('.drawer-backdrop');
+          if (!hamburger || !drawer) return;
+
+          const setDrawerState = (isOpen) => {
+            hamburger.setAttribute('aria-expanded', String(isOpen));
+            drawer.classList.toggle('is-open', isOpen);
+            document.body.classList.toggle('is-drawer-open', isOpen);
+            drawer.hidden = !isOpen;
+            if (backdrop) backdrop.hidden = !isOpen;
+          };
+
+          hamburger.addEventListener('click', (e) => {
+            e.preventDefault();
+            const isOpen = hamburger.getAttribute('aria-expanded') === 'true';
+            setDrawerState(!isOpen);
+          });
+
+          if (backdrop) {
+            backdrop.addEventListener('click', () => setDrawerState(false));
+          }
+
+          drawer.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => setDrawerState(false));
+          });
+
+          document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && hamburger.getAttribute('aria-expanded') === 'true') {
+              setDrawerState(false);
+            }
+          });
+
+          window.addEventListener('resize', () => {
+            if (window.innerWidth > 640 && hamburger.getAttribute('aria-expanded') === 'true') {
+              setDrawerState(false);
+            }
+          });
+        };
+
+        const initFaq = () => {
+          const heads = document.querySelectorAll('.faq-head');
+          if (!heads.length) return;
+
+          heads.forEach((head) => {
+            if (head.dataset.faqBound === 'true') return;
+            head.dataset.faqBound = 'true';
+
+            head.addEventListener('click', () => {
+              const isExpanded = head.getAttribute('aria-expanded') === 'true';
+              const nextState = !isExpanded;
+              head.setAttribute('aria-expanded', String(nextState));
+
+              const body = head.nextElementSibling;
+              if (body && body.classList.contains('faq-body')) {
+                body.hidden = !nextState;
+              }
+            });
+          });
+        };
+
+        const init = () => {
+          initDrawer();
+          initFaq();
+        };
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', init);
+        } else {
+          init();
+        }
+      })();
+    </script>
+  </body>
+</html>
